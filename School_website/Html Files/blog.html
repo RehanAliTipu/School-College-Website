@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Allied School</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.2/css/fontawesome.min.css"
+    />
+  </head>
+  <body>
+    <!-------Section-navbar-Started--------------->
+    <section class="Sub-header blog">
+      <nav>
+        <a href="index.html">
+          <img src="./IMages/Allied_logo-removebg-preview.png" alt="Our Logo" />
+        </a>
+        <div class="nav-links" id="navLinks">
+          <li onclick="hideMenu()" class="icons">
+            <i class="fa-solid fa-x"></i>
+          </li>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="courses.html">COURSES</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <li onclick="showMenu()" class="icons">
+          <i class="fa-solid fa-bars" style="color: white"></i>
+        </li>
+      </nav>
+      <h1>Our Certificates & Online Programs for 2024</h1>
+    </section>
+    <!--------Section-navbar-Ended---------------->
+
+    <!-------Section- -Started--------------->
+    <section class="blog-content">
+      <div class="row">
+        <div class="blog-left">
+          <img src="./IMages/hoding degree.jpg" alt="" />
+          <h2>Our Certificates & Online Programs for 2024</h2>
+          <p>
+            Recognizing the successful completion of our comprehensive program,
+            this certificate acknowledges the knowledge, skills, and dedication
+            demonstrated by the recipient.
+          </p>
+          <br />
+          <p>
+            This certificate is awarded to those who have met all requirements,
+            showcasing excellence, commitment, and the ability to apply learned
+            expertise effectively.A testament to hard work and achievement, this
+            certificate signifies a strong foundation for future professional
+            and academic endeavors.This certificate validates the recipient's
+            perseverance and mastery of the course material, opening doors to
+            new opportunities and continued growth.
+          </p>
+          <br />
+          <p>
+            This certificate is a symbol of dedication and accomplishment,
+            reflecting the recipient's hard work, proficiency, and readiness to
+            apply their knowledge in real-world scenarios, paving the way for
+            future success and continued professional development."This
+            certificate highlights the recipient's commitment to excellence and
+            their ability to overcome challenges, marking a significant step in
+            their academic or career journey.
+          </p>
+          <br />
+          <p>
+            This certificate represents a significant milestone, symbolizing the
+            recipient's dedication, hard work, and achievement. It acknowledges
+            the successful completion of a rigorous program, where the recipient
+            has demonstrated both theoretical understanding and practical
+            application of the skills learned. The award reflects not only the
+            knowledge gained but also the perseverance and commitment shown
+            throughout the course.
+          </p>
+          <br />
+          <p>
+            This certificate proves the recipient's ability to excel in
+            challenging environments, paving the way for future success. It
+            signifies their readiness to tackle new opportunities, marking a key
+            step toward ongoing growth and excellence in their field.
+          </p>
+          <div class="comment">
+            <h3>Leave a comment</h3>
+            <form
+              action="https://formspree.io/f/xvgpqvdz"
+              method="post"
+              class="comment-form"
+            >
+              <input
+                name="NAME"
+                type="text"
+                placeholder="Enter Your Name"
+                required
+              />
+              <input name="EMAIL" type="email" placeholder="Enter Email" required />
+              <textarea
+                name="MESSAGE"
+                rows="5"
+                placeholder="Your Comment"
+                required
+              ></textarea>
+              <button class="hero-btn red-btn" type="submit">
+                POST COMMENT
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="blog-right">
+          <h3>Post Categories</h3>
+          <div>
+            <span>Bussiness Analytics</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>Machine Learning</span>
+            <span>28</span>
+          </div>
+          <div>
+            <span>Data Science </span>
+            <span>19</span>
+          </div>
+          <div>
+            <span>Computer Science</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>Environmental Science </span>
+            <span>31</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--------Section- -Ended---------------->
+
+    <!-------Section-FOoter-Started--------------->
+    <section class="footer">
+      <h4>about us</h4>
+      <p>
+        We are committed to providing an enriching educational experience that
+        nurtures academic excellence, creativity, and personal growth.
+      </p>
+      <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+      <p>Made with <i class="fa-regular fa-heart"></i> By Rehan Ali.</p>
+    </section>
+    <!--------Section- -Ended---------------->
+
+    <!-------Section-Script-Logic-Started--------------->
+    <script src="script.js"></script>
+    <!--------Section-Ended--------------->
+  </body>
+</html>
